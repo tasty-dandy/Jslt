@@ -1,25 +1,29 @@
 //! Suites et modifications par position. L'original n'est jamais modifié.
 
+use num_integer::Integer;
+use num_traits::{ToPrimitive, Zero};
+
 use super::prelude::*;
+use crate::int::Int;
 
 /// Longueur maximale d'une série.
-const MAX_RANGE: i128 = 1_000_000;
+const MAX_RANGE: i64 = 1_000_000;
 
 fn range(_: &mut Context<'_>, args: &Args<'_>) -> Result<Value> {
+    let integer = |value: &Value| to_int(value).map(|int| int.to_big());
     let (start, end) = (args.get(0), args.get(1));
-    let (first, last) = if end.is_null() { (0, to_i64(start)?) } else { (to_i64(start)?, to_i64(end)?) };
-    let step = if args.get(2).is_null() { 1 } else { to_i64(args.get(2))? };
-    if step == 0 {
+    let (first, last) = if end.is_null() { (0.into(), integer(start)?) } else { (integer(start)?, integer(end)?) };
+    let step = if args.get(2).is_null() { 1.into() } else { integer(args.get(2))? };
+    if step.is_zero() {
         return Err(Error::new("range : le pas ne peut pas être nul"));
     }
-    let (first, step) = (i128::from(first), i128::from(step));
-    let gap = i128::from(last) - first;
     // Quotient arrondi vers le haut : le dernier pas peut être incomplet.
-    let length = if (gap > 0) == (step > 0) { (gap.abs() + step.abs() - 1) / step.abs() } else { 0 };
-    if length > MAX_RANGE {
+    let length = Integer::div_ceil(&(last - &first), &step);
+    if length > MAX_RANGE.into() {
         return Err(Error::new(format!("range : série trop grande ({length} éléments, maximum {MAX_RANGE})")));
     }
-    Ok(Value::array((0..length).map(|index| (first + index * step) as i64)))
+    let length = length.to_i64().unwrap_or(0);
+    Ok(Value::array((0..length).map(|index| Value::Int(Int::from_big(&first + &step * index)))))
 }
 
 fn slice(_: &mut Context<'_>, args: &Args<'_>) -> Result<Value> {

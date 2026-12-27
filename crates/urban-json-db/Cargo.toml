@@ -1,0 +1,16 @@
+[package]
+name = "urban-json-db"
+description = "Plugin urban-json : lecture de bases SQL, SQLite inclus"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+urban-json.workspace = true
+base64 = "0.23.1"
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+
+[lints]
+workspace = true

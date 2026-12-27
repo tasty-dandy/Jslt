@@ -170,3 +170,20 @@ fn context<'a>(source: &Value, options: Options<'a>) -> Result<Context<'a>> {
     };
     Ok(Context::new(options.functions.unwrap_or(FunctionRegistry::builtin()), source.clone(), parameters))
 }
+
+/// Le code Rust de la documentation est compilé et exécuté avec les tests.
+#[cfg(doctest)]
+mod documentation {
+    #[doc = include_str!("../../../docs/extensibilite.md")]
+    struct Extensibility;
+    #[doc = include_str!("../../../docs/extensibilite.en.md")]
+    struct ExtensibilityEnglish;
+    #[doc = include_str!("../../../docs/integration.md")]
+    struct Embedding;
+    #[doc = include_str!("../../../docs/integration.en.md")]
+    struct EmbeddingEnglish;
+    #[doc = include_str!("../../../README.md")]
+    struct Readme;
+    #[doc = include_str!("../../../README.en.md")]
+    struct ReadmeEnglish;
+}

@@ -1,0 +1,200 @@
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+44 20-3122 ", "r": "CN"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 (0)   93823", "r": "fr"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "0033- 1374a", "r": "GB"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "06.9263- 1-62x", "r": "MX"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "06.30 90a", "r": "FR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "(0)1.- 61622049", "r": "AU"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+44 20334 2-00 3", "r": "AR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+61 4 6763 x", "r": "US"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+888- 1788  ext 12", "r": "FR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "tel:+33 129 ext 12", "r": "fr"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+55 112 2", "r": "FR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 6 5 6399x", "r": "001"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "06 4 -38 8724", "r": "AU"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 (0)18-8818- ext 12", "r": "AU"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+52 1.4155277-0", "r": "AR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+52 1.560139789 a", "r": "GB"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "(0)1-601", "r": "IN"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+888 75-4  ext 12", "r": "001"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+44 20.3686a", "r": "IN"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "06.-12", "r": "AR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "00336-9725", "r": "ZZ"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+55 11-122", "r": "IT"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+39 06 6-7 3a", "r": "CN"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+80054  --6", "r": "MX"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "020916", "r": "fr"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+39 06-651623", "r": "GB"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 690321438a", "r": "MX"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+49 3011654a", "r": "CN"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "(0)198-7275", "r": "BR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+55 11 -474416018x", "r": "DE"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+54 9 11-65-55 8", "r": "IN"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+39 06 709673", "r": null}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+44 20 3-5399a", "r": "001"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "tel:+33-2 5 ext 12", "r": "001"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+52 1 723 1- ext 12", "r": "FR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+55 11 387 ext 12", "r": "IT"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+39 06 -42", "r": "IT"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+888-98-3 8127x", "r": "US"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+55 1107824", "r": "FR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+54 9 11-15 800 788 ext 12", "r": "BR"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+39 06-14160a", "r": "DE"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "0033- 7-727--12", "r": "BR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+39 06. 601 ext 12", "r": "fr"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+44 20 -3218547", "r": "US"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+44 20 529", "r": "IN"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 6  73941-", "r": "AU"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+39 06 431-9a", "r": "AR"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 (0)2074-1a", "r": "AR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+49 30--62318-2 1", "r": "001"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "tel:+33  04 7", "r": ""}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+44 20-213111", "r": "GB"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+39 06-15204-576 ext 12", "r": "ZZ"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+52 1.42018-2-x", "r": ""}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "650709 0 ext 12", "r": "IT"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+888--870731 9", "r": "IT"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 6.147909 ext 12", "r": "GB"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+55 11.829812 ext 12", "r": "IN"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+55 11.9344620", "r": "ZZ"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+1 650-518-63", "r": "MX"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "(0)1-3723", "r": "IT"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 (0)  255228-7a", "r": ""}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+49 30 3 013a", "r": "CN"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 6 41821568x", "r": "AR"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 6 6737a", "r": "DE"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+55 11-99 1047", "r": "CN"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+49 3038 3-12291a", "r": "DE"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "068760", "r": "ZZ"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+39 06 021175871", "r": "FR"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+49 30-5 792-", "r": "FR"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "650- 562", "r": "US"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 6 763", "r": "IT"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+61 4-68-56x", "r": "IT"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "00336-7895  8", "r": "US"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 64 6996552 ", "r": "DE"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+1 650.38705--9 ext 12", "r": "AU"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+39 06 3 33--909 ext 12", "r": "BR"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+800 0473 ext 12", "r": "AR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "00336 335 ext 12", "r": "001"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+54 9 11. 3828654x", "r": "BR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "tel:+33.104", "r": "fr"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 (0)23202420", "r": "BR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+44 20-14 ext 12", "r": "CN"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "06.8506", "r": "BR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+52 1.-547 9 - ext 12", "r": "BR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+800-0162133- ext 12", "r": "AR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+54 9 11 942 25244x", "r": "US"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+39 06--3 29 ext 12", "r": "BR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "020.7736759-79", "r": "ZZ"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+61 4-544", "r": "US"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "650-4202a", "r": "IT"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+39 06 36209-335a", "r": "ZZ"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+52 1 49060 ext 12", "r": "001"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+52 1.2251987092x", "r": "AR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+49 30 7047534551", "r": "DE"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+54 9 11--  1956", "r": "fr"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "06-894786456", "r": "IT"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+61 4.56820x", "r": "MX"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "020375a", "r": null}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "00336 0203 21", "r": "ZZ"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+54 9 11-47-801  4", "r": "IT"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+49 30.106683", "r": ""}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 (0) 51-5282 8a", "r": "BR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+888--6224 373a", "r": "AU"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 (0)  96 641613", "r": ""}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "00336 345836  77a", "r": "AR"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 (0) 69-3928 7 x", "r": "FR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "06110025 58", "r": ""}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 6.579622a", "r": "AR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+888.968575050", "r": ""}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+44 20685", "r": "001"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "00336 -222945795", "r": "GB"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "0033-7562", "r": "ZZ"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "020 7  6-x", "r": "FR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "00336  06099 64", "r": "IN"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "tel:+33 49603- ", "r": "CN"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "020  587 834", "r": "fr"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "65084273", "r": "001"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "020-  96441a", "r": "fr"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "(0)1.-62114a", "r": null}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+54 9 1142107-66", "r": "FR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "020810-", "r": "IN"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "020.60713", "r": "IN"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 (0).482 24291a", "r": "IT"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+54 9 1173 583", "r": "FR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+61 4.82-0", "r": "CN"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "020 055715712", "r": "AR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+49 30. 568-76 54", "r": "US"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+54 9 117625", "r": "BR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+55 11 -865-8998", "r": "US"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 (0)- 5-7604307", "r": ""}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "tel:+33.42805-777", "r": "AU"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+52 14015-", "r": "AR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+49 30.87- x", "r": "AR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 6 69-1-26727a", "r": "fr"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+54 9 11 5036x", "r": "IN"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+39 06 5 61576 ext 12", "r": "IT"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "tel:+3373  -1371", "r": "AR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "00336.3544x", "r": null}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "650-8971 ", "r": "IN"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 (0)7877-7126-", "r": "IT"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+8882 635907a", "r": "GB"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+44 20 -41-7", "r": "MX"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+8002938-1330", "r": "FR"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "(0)1-351 ext 12", "r": "MX"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 (0) 259 26146-x", "r": "IT"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+80004939a", "r": "001"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "650.568463 2", "r": "AR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "00336  876782", "r": "IT"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+54 9 11 464413945", "r": "001"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "00336 1705", "r": "GB"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+61 4.721435a", "r": "AU"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+54 9 11  39158846a", "r": ""}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+61 4 314-03957-", "r": "AU"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "0033.06-", "r": "MX"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 (0)-19170 ext 12", "r": "001"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "0033623349756 a", "r": "IT"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+55 1176933-6x", "r": "MX"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+44 20-6700-1", "r": "DE"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "650.194--3549", "r": "BR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+49 30899a", "r": "DE"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+55 112496843134a", "r": "DE"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+61 4.168- 2", "r": "fr"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+55 11.-19", "r": "IN"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "020.48 -516 ext 12", "r": "AU"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+888293599 572", "r": "BR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+49 3062-  ext 12", "r": "AR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "(0)1-538190355", "r": "GB"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+54 9 11.-6651392", "r": "IN"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+49 30 0322", "r": "US"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "(0)1-9 -7 33x", "r": "BR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 (0) 14811167", "r": "AR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+54 9 11.4 5", "r": "fr"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+1 650 590- ext 12", "r": "BR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "650-971365a", "r": ""}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+52 1 215 ", "r": "001"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "0033 63059918x", "r": null}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+800 -70-84145", "r": "US"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "650.21812", "r": "IT"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "0663961761 ext 12", "r": "AU"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 (0).7530 53300x", "r": "FR"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+800.491 7339x", "r": "MX"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "650-08103 6a", "r": "DE"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+39 06 2529x", "r": "GB"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+800.91-0", "r": "BR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+1 650-16261865x", "r": "fr"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 (0)-76575724-9", "r": "BR"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+39 0652- 540", "r": "IN"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "062732037 ext 12", "r": "AU"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "(0)10944a", "r": "001"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+52 1-72--0-429x", "r": "GB"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "(0)1 0446", "r": "GB"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+39 06 79488 ext 12", "r": "AU"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "0033 332x", "r": "FR"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+55 11-8-48 25 ext 12", "r": ""}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+33 (0)--08", "r": "AU"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+54 9 11.1729a", "r": "US"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+55 1146621x", "r": "US"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+39 06 96 55885- ", "r": "001"}, "result": true}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+55 11-603 ext 12", "r": "CN"}, "result": false}
+{"template": "{ \"r\": phoneisvalid($.n, $.r) }", "source": {"n": "+80090- ", "r": "BR"}, "result": false}

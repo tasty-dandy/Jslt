@@ -11,13 +11,12 @@ fn text<'v>(case: &'v Value, name: &str) -> &'v str {
 
 fn debug_options(case: &Value) -> DebugOptions {
     let items = |name: &str| case.get(name).and_then(Value::as_array).cloned().unwrap_or_default();
-    let mut options = DebugOptions::default();
-    options.break_functions = items("break_functions").iter().map(|name| name.to_text().to_string()).collect();
-    options.break_lines = items("break_lines").iter().filter_map(|line| Some(line.as_i64()? as usize)).collect();
-    if let Some(steps) = case.get("max_steps").and_then(Value::as_i64) {
-        options.max_steps = steps as usize;
+    let max_steps = case.get("max_steps").and_then(Value::as_i64);
+    DebugOptions {
+        break_functions: items("break_functions").iter().map(|name| name.to_text().to_string()).collect(),
+        break_lines: items("break_lines").iter().filter_map(|line| Some(line.as_i64()? as usize)).collect(),
+        max_steps: max_steps.map_or(DebugOptions::default().max_steps, |steps| steps as usize),
     }
-    options
 }
 
 fn run(case: &Value) -> Result<Value, Error> {

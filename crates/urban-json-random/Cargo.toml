@@ -1,0 +1,22 @@
+[package]
+name = "urban-json-random"
+description = "Plugin urban-json : génération de données aléatoires"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+urban-json.workspace = true
+base64 = "0.23.1"
+fake = "5.1.0"
+jiff = "1.1.1"
+rand = "0.10.5"
+regex-syntax = "0.8.12"
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+fancy-regex = "0.22"

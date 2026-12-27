@@ -1703,3 +1703,14 @@
 {"kind": "transform", "template": "{ \"r\": when($.x) { \"a\": { \"toto\": 1 }, \"default\": null } }", "source": {"x": "a"}, "result": {"r": {"toto": 1}}}
 {"kind": "transform", "template": "{ \"r\": switch($.x) { \"a\": 1, \"default\": 0 } }", "source": {"x": "a"}, "result": {"r": 1}}
 {"kind": "transform", "template": "{ \"v:\": \"b\", \"r\": when(v:) { \"a\": 1, \"b\": 2 } }", "source": {}, "result": {"r": 2}}
+{"kind": "transform", "template": "{ \"r\": range($.a[0], $.a[1]) }", "source": {"a": [-36893488147419103232, -36893488147419103229]}, "result": {"r": [-36893488147419103232, -36893488147419103231, -36893488147419103230]}}
+{"kind": "transform", "template": "{ \"r\": range($.a[0], $.a[1], $.a[2]) }", "source": {"a": [1180591620717411303424, 1180591620717411303419, -2]}, "result": {"r": [1180591620717411303424, 1180591620717411303422, 1180591620717411303420]}}
+{"kind": "transform", "template": "{ \"r\": range($.a[0], $.a[1], $.a[2]) }", "source": {"a": [-36893488147419103232, 3, 2]}, "error": "JsltError", "message": "range : série trop grande (18446744073709551618 éléments, maximum 1000000)"}
+{"kind": "transform", "template": "{ \"r\": range($.a[0], $.a[1], $.a[2]) }", "source": {"a": [0, 5, 1208925819614629174706176]}, "result": {"r": [0]}}
+{"kind": "transform", "template": "{ \"r\": range($.a[0], $.a[1], $.a[2]) }", "source": {"a": [5, 0, -2]}, "result": {"r": [5, 3, 1]}}
+{"kind": "transform", "template": "{ \"r\": range($.a[0], $.a[1], $.a[2]) }", "source": {"a": [5, 0, 2]}, "result": {"r": []}}
+{"kind": "transform", "template": "{ \"r\": range($.a[0], $.a[1], $.a[2]) }", "source": {"a": [0, 4, -1]}, "result": {"r": []}}
+{"kind": "transform", "template": "{ \"r\": range($.a[0]) }", "source": {"a": [3]}, "result": {"r": [0, 1, 2]}}
+{"kind": "transform", "template": "{ \"r\": range($.a[0]) }", "source": {"a": [-3]}, "result": {"r": []}}
+{"kind": "transform", "template": "{ \"r\": range($.a[0], $.a[1], $.a[2]) }", "source": {"a": [0, 7, 3]}, "result": {"r": [0, 3, 6]}}
+{"kind": "transform", "template": "{ \"r\": range($.a[0], $.a[1], $.a[2]) }", "source": {"a": [7, 0, -3]}, "result": {"r": [7, 4, 1]}}

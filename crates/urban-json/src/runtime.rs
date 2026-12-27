@@ -334,7 +334,7 @@ impl<'a> Context<'a> {
 }
 
 /// Refuse une valeur dont l'imbrication dépasse la limite du moteur.
-pub(crate) fn check_depth(value: &Value) -> Result<()> {
+pub fn check_depth(value: &Value) -> Result<()> {
     if value.deeper_than(MAX_DEPTH) {
         return Err(Error::new(format!("valeur imbriquée sur plus de {MAX_DEPTH} niveaux")));
     }

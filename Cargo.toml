@@ -1,16 +1,27 @@
 [workspace]
-members = ["crates/*"]
+members = ["crates/*", "apps/*"]
 resolver = "3"
 
 [workspace.package]
 version = "0.9.0"
 edition = "2024"
-rust-version = "1.88"
+rust-version = "1.89"
 license = "MIT"
 repository = "https://github.com/tasty-dandy/Jslt"
 
 [workspace.dependencies]
 urban-json = { path = "crates/urban-json", version = "0.9.0" }
+urban-json-csv = { path = "crates/urban-json-csv", version = "0.9.0" }
+urban-json-db = { path = "crates/urban-json-db", version = "0.9.0" }
+urban-json-editor = { path = "crates/urban-json-editor", version = "0.9.0" }
+urban-json-elastic = { path = "crates/urban-json-elastic", version = "0.9.0" }
+urban-json-excel = { path = "crates/urban-json-excel", version = "0.9.0" }
+urban-json-files = { path = "crates/urban-json-files", version = "0.9.0" }
+urban-json-html = { path = "crates/urban-json-html", version = "0.9.0" }
+urban-json-http = { path = "crates/urban-json-http", version = "0.9.0" }
+urban-json-phone = { path = "crates/urban-json-phone", version = "0.9.0" }
+urban-json-random = { path = "crates/urban-json-random", version = "0.9.0" }
+urban-json-xml = { path = "crates/urban-json-xml", version = "0.9.0" }
 
 [workspace.lints.rust]
 unsafe_code = "forbid"

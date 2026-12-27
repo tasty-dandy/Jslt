@@ -1,0 +1,21 @@
+[package]
+name = "urban-json-playground"
+description = "Application web pour essayer un template JSLT"
+publish = false
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+axum = { version = "0.8.9", default-features = false, features = ["http1", "tokio"] }
+tokio = { version = "1.55.1", features = ["macros", "net", "rt-multi-thread", "signal"] }
+urban-json.workspace = true
+urban-json-editor.workspace = true
+
+[dev-dependencies]
+tower = { version = "0.5.3", features = ["util"] }
+
+[lints]
+workspace = true

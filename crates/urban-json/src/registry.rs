@@ -192,9 +192,10 @@ fn parse_signature(signature: &str) -> Option<(String, Vec<ParameterInfo>)> {
     }
     // Découpe sur les virgules hors guillemets (un défaut peut en contenir une).
     let mut parts = vec![String::new()];
-    let mut quoted = false;
+    let (mut quoted, mut escaped) = (false, false);
     for c in rest.chars() {
-        quoted ^= c == '"';
+        quoted ^= c == '"' && !escaped;
+        escaped = c == '\\' && !escaped;
         if c == ',' && !quoted {
             parts.push(String::new());
         } else {
@@ -323,5 +324,20 @@ impl FunctionRegistry {
             )));
         }
         Ok(info)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn signatures_accept_any_default() {
+        let info =
+            FunctionInfo::new(r#"f(a!, b: str = "\"", c: str = "\\", d: str = ",", ...rest)"#, |_, _| Ok(Value::Null));
+        let defaults: Vec<_> = info.parameters.iter().map(|p| p.default.clone()).collect();
+        let text = |text: &str| Some(Value::from(text));
+        assert_eq!(defaults, [None, text("\""), text("\\"), text(","), None]);
+        assert!(info.parameters[0].required && info.accepts_varargs());
     }
 }

@@ -12,7 +12,8 @@ use crate::parser;
 use crate::value::{Object, Value};
 
 pub use crate::operators::to_bool;
-pub(crate) use crate::runtime::check_depth;
+pub use crate::pytext::{is_space, parse_float, parse_int, strip};
+pub use crate::runtime::check_depth;
 
 /// Longueur au-delà de laquelle une fonction refuse de fabriquer un texte : un
 /// `repeat("x", 1e15)` doit rendre une erreur, pas épuiser la mémoire.
@@ -185,4 +186,45 @@ pub(crate) fn text_size(size: i64) -> Result<usize> {
 pub(crate) fn pad_left(text: &str, size: usize, fill: char) -> String {
     let missing = size.saturating_sub(text.chars().count());
     std::iter::repeat_n(fill, missing).chain(text.chars()).collect()
+}
+
+/// Contenu d'un fichier texte en UTF-8, sans l'éventuelle marque d'ordre (BOM).
+///
+/// `function` nomme la fonction appelante dans le message d'erreur.
+pub fn read_text(function: &str, path: &str) -> Result<String> {
+    let failed = |why: String| Error::new(format!("{function} : lecture impossible de {} ({why})", str_repr(path)));
+    let mut text = String::from_utf8(read_bytes(function, path)?).map_err(|error| failed(error.to_string()))?;
+    if text.starts_with('\u{feff}') {
+        text.drain(..'\u{feff}'.len_utf8());
+    }
+    Ok(text)
+}
+
+/// Contenu brut d'un fichier.
+pub fn read_bytes(function: &str, path: &str) -> Result<Vec<u8>> {
+    std::fs::read(path)
+        .map_err(|error| Error::new(format!("{function} : lecture impossible de {} ({error})", str_repr(path))))
+}
+
+/// Texte entre apostrophes, pour les messages d'erreur.
+pub fn str_repr(text: &str) -> String {
+    crate::pytext::str_repr(text)
+}
+
+/// Nom de propriété tiré d'un nom de colonne : accents retirés, espaces et
+/// guillemets changés en `_`, autres caractères supprimés.
+pub fn column_label(name: &str) -> String {
+    use unicode_normalization::{UnicodeNormalization, char::canonical_combining_class};
+    let mut label = String::new();
+    for c in name.nfkd() {
+        match c {
+            ' ' | '\'' | '"' => label.push('_'),
+            _ if canonical_combining_class(c) == 0 && c.is_ascii_alphanumeric() => label.push(c),
+            _ => {}
+        }
+    }
+    while label.contains("___") {
+        label = label.replace("___", "_");
+    }
+    label.replace("__", "_")
 }
