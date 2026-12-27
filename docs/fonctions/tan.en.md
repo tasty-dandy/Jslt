@@ -1,0 +1,33 @@
+# `tan`
+
+*[Français](tan.md) · English*
+
+Tangent of an angle in radians
+
+```
+tan(token)
+```
+
+**Example**
+
+```jslt
+{ "r": tan($.n) }
+```
+
+```json
+{ "n": 0 }
+```
+
+```json
+{ "r": 0.0 }
+```
+
+| Parameter | Expected | Note |
+|---|---|---|
+| `token` | optional |  |
+
+**Chapter**: [Numbers and maths](../nombres.en.md) · **Index**: [all functions](sommaire.en.md)
+
+---
+
+[← jslt guide](../guide.en.md)
