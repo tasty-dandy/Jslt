@@ -22,7 +22,7 @@ fn main() -> Result<(), Error> {
 
 ```toml
 [dependencies]
-urban-json = { git = "https://github.com/tasty-dandy/Jslt" }
+urban-json = "0.9"
 ```
 
 ## At a glance
