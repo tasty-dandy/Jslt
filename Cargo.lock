@@ -856,10 +856,12 @@ dependencies = [
  "jiff-static",
  "jiff-tzdb",
  "jiff-tzdb-platform",
+ "js-sys",
  "log",
  "portable-atomic",
  "portable-atomic-util",
  "serde_core",
+ "wasm-bindgen",
  "windows-link 0.2.1",
 ]
 
@@ -2111,8 +2113,25 @@ dependencies = [
  "axum",
  "tokio",
  "tower",
- "urban-json",
  "urban-json-editor",
+ "urban-json-playground-core",
+]
+
+[[package]]
+name = "urban-json-playground-core"
+version = "0.9.0"
+dependencies = [
+ "urban-json",
+]
+
+[[package]]
+name = "urban-json-playground-web"
+version = "0.9.0"
+dependencies = [
+ "jiff",
+ "urban-json-playground-core",
+ "uuid",
+ "wasm-bindgen",
 ]
 
 [[package]]

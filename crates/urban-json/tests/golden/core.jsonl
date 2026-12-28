@@ -695,8 +695,6 @@
 {"kind": "transform", "template": "{ \"r\": datediff($.a, $.b, \"weekday\") }", "source": {"a": "2026-11-13T09:00:00", "b": "2026-11-20T09:00:00"}, "result": {"r": 5}}
 {"kind": "transform", "template": "{ \"r\": datediff($.a, $.b, \"weekday\") }", "source": {"a": "2026-11-14T09:00:00", "b": "2026-11-15T09:00:00"}, "result": {"r": 0}}
 {"kind": "transform", "template": "{ \"r\": datediff($.a, $.b, \"weekday\") }", "source": {"a": "2026-11-20T09:00:00", "b": "2026-11-13T09:00:00"}, "result": {"r": -5}}
-{"kind": "transform", "template": "{ \"r\": today() }", "result": {"r": "2026-12-27T00:00:00"}}
-{"kind": "transform", "template": "{ \"r\": today(true) }", "result": {"r": "2026-12-27T00:00:00+00:00"}}
 {"kind": "transform", "template": "{ \"r\": dateduration($.a, $.b) }", "source": {"a": "2026-01-31T08:00:00", "b": "2027-03-02T09:30:10"}, "result": {"r": {"negative": false, "years": 1, "months": 1, "days": 2, "hours": 1, "minutes": 30, "seconds": 10}}}
 {"kind": "transform", "template": "{ \"r\": dateduration($.a, $.b) }", "source": {"a": "2026-03-02T00:00:00", "b": "2026-03-01T00:00:00"}, "result": {"r": {"negative": true, "years": 0, "months": 0, "days": 1, "hours": 0, "minutes": 0, "seconds": 0}}}
 {"kind": "transform", "template": "{ \"r\": dateduration($.a, $.b) }", "source": {"a": "2026-01-01T00:00:00"}, "result": {"r": null}}

@@ -53,7 +53,7 @@ Le [guide](docs/guide.md) présente chaque construction ; ses exemples sont exé
 | `crates/urban-json-{csv,db,elastic,excel,files,html,http,phone,random,xml}` | les dix plugins |
 | `crates/urban-json-plugins` | les plugins réunis, un drapeau Cargo chacun |
 | `crates/urban-json-editor` | le composant web `<jslt-editor>` : coloration et complétion |
-| `apps/playground` | une page web pour essayer un template |
+| `apps` | une page web pour essayer un template : `playground` avec serveur, `playground-web` sans (WebAssembly), [en ligne](https://tasty-dandy.github.io/Jslt/) |
 | `grammar` | la grammaire de référence du langage (ANTLR), que l'analyseur suit à la main |
 
 ## Développement

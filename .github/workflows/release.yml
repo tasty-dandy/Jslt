@@ -1,0 +1,31 @@
+# Crée un paquet de livraison à chaque livraison sur main : une release GitHub
+# avec le serveur du playground (Linux) et la page statique.
+name: Livraison
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/site
+      - name: Tests
+        run: cargo test --workspace --all-features --locked
+      - name: Paquets
+        run: .github/package.sh "${{ github.run_number }}"
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=$(cat target/dist/TAG)
+          rm target/dist/TAG
+          gh release create "$tag" target/dist/* --target "$GITHUB_SHA" --title "urban-json $tag" --generate-notes
