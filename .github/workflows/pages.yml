@@ -1,0 +1,30 @@
+# Publie la page statique du playground à chaque livraison sur dev.
+name: Page
+
+on:
+  push:
+    branches: [dev]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/site
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: target/site
+      - id: deployment
+        uses: actions/deploy-pages@v5
