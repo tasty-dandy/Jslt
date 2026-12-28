@@ -25,6 +25,10 @@ jobs:
       - uses: ./.github/actions/site
       - uses: actions/upload-pages-artifact@v5
         with:
+          # Un nom par tentative : deux dépôts de même nom bloquent une relance.
+          name: github-pages-${{ github.run_attempt }}
           path: target/site
       - id: deployment
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
