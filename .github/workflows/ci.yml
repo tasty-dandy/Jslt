@@ -44,3 +44,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: ./.github/actions/site
+
+  packages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install stable --profile minimal && rustup default stable
+      # Les crates tels que crates.io les recevrait, compilés chacun à part.
+      - run: cargo package --workspace --exclude 'urban-json-playground*' --locked

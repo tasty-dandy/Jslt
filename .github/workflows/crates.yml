@@ -1,0 +1,28 @@
+# Publie sur crates.io, à chaque livraison sur main, les versions qui n'y sont
+# pas encore.
+name: crates.io
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: crates-io
+
+jobs:
+  publish:
+    # Le jeton est rangé dans cet environnement ; seul main y a droit.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: crates.io
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install stable --profile minimal && rustup default stable
+      - run: cargo test --workspace --all-features --locked
+      - run: .github/publish-crates.sh
+        env:
+          CARGO_REGISTRY_TOKEN: ${{ secrets.CARGO_REGISTRY_TOKEN }}

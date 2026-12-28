@@ -8,6 +8,9 @@ edition = "2024"
 rust-version = "1.89"
 license = "MIT"
 repository = "https://github.com/tasty-dandy/Jslt"
+homepage = "https://tasty-dandy.github.io/Jslt/"
+keywords = ["json", "jslt", "jsonpath", "template", "transform"]
+categories = ["encoding", "template-engine"]
 
 [workspace.dependencies]
 urban-json = { path = "crates/urban-json", version = "0.9.0" }

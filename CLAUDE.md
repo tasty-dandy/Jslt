@@ -28,3 +28,7 @@ enregistre la trace. La grammaire de référence est dans `grammar/`.
 
 - Une livraison sur `dev` publie la page statique (`pages.yml`).
 - Une livraison sur `main` crée une release GitHub (`release.yml`).
+- Elle publie aussi sur crates.io les crates de `crates/` dont la version n'y est
+  pas encore (`crates.yml`). Une version publiée ne se remplace pas : pour livrer
+  un changement, augmenter `version` dans `Cargo.toml`, y compris dans
+  `[workspace.dependencies]`.
