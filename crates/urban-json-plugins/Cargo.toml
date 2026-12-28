@@ -1,0 +1,41 @@
+[package]
+name = "urban-json-plugins"
+description = "Plugins urban-json réunis, un drapeau Cargo par plugin"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+urban-json.workspace = true
+urban-json-csv = { workspace = true, optional = true }
+urban-json-db = { workspace = true, optional = true }
+urban-json-elastic = { workspace = true, optional = true }
+urban-json-excel = { workspace = true, optional = true }
+urban-json-files = { workspace = true, optional = true }
+urban-json-html = { workspace = true, optional = true }
+urban-json-http = { workspace = true, optional = true }
+urban-json-phone = { workspace = true, optional = true }
+urban-json-random = { workspace = true, optional = true }
+urban-json-xml = { workspace = true, optional = true }
+
+[features]
+default = ["csv", "db", "elastic", "excel", "files", "html", "http", "phone", "random", "xml"]
+csv = ["dep:urban-json-csv"]
+db = ["dep:urban-json-db"]
+elastic = ["dep:urban-json-elastic"]
+excel = ["dep:urban-json-excel"]
+files = ["dep:urban-json-files"]
+html = ["dep:urban-json-html"]
+http = ["dep:urban-json-http"]
+phone = ["dep:urban-json-phone"]
+random = ["dep:urban-json-random"]
+xml = ["dep:urban-json-xml"]
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+rusqlite = "0.44.0"
+tempfile = "3.27.0"

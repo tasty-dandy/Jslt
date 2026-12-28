@@ -1,0 +1,21 @@
+urban-json (Rust)
+
+Ce dépôt est le portage en Rust de :
+
+- urban-json, version Python — https://github.com/gaelgael5/Jslt
+  Copyright (c) 2026 black beard, licence MIT (fichier LICENSE du dépôt ;
+  les métadonnées de ses paquets annoncent Apache-2.0).
+- jslt, version .NET — https://github.com/Black-Beard-Sdk/jslt
+
+Repris sans changement de fond : la documentation (docs/), le composant
+d'édition (crates/urban-json-editor/static et tests) et la page du playground
+(apps/playground/static).
+
+grammar/JsltLexer.g4 et grammar/JsltParser.g4 : copyright (c) 2020-2021
+Gael Beard, licence Apache 2.0 (en-tête de chaque fichier,
+http://www.apache.org/licenses/LICENSE-2.0).
+
+crates/urban-json-random/src/naughty.rs : extrait de la « Big List of Naughty
+Strings », copyright (c) 2015-2020 Max Woolf, licence MIT.
+
+Texte de la licence MIT : fichier LICENSE.

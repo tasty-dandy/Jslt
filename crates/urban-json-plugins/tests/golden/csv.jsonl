@@ -1,0 +1,300 @@
+{"template": "{ \"r\": parsecsv($.t, true, \";\", \"\\\"\", \"\", \"a;b\", false) }", "source": {"t": "--3é.\". \n0071null\n'False ²²btrue²\"1 1"}, "result": [{"3e_": "0071null"}, {"3e_": "'False ²²btrue²\"1 1"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \",\", \"'\") }", "source": {"t": "truea\n'\n-3Âge x1"}, "result": [{"truea": "-3Âge x1"}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "\r\n2.51\r\n\nFalse"}, "result": [{}, {}, {}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": ""}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true, null) }", "source": {"t": "\r007False;\n.007b\r \"\"\n2.5null\"\"b ;-3\"\r\n"}, "result": [{}, {}, {}, {}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "é"}, "result": [{"Column0": "é"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \",\") }", "source": {"t": "bFalse\"_-3\ntrue;..False-;\\\\²nulla\n\r\n².;"}, "result": [{"bFalse_3": "true;..False-;\\²nulla"}, {"bFalse_3": null}, {"bFalse_3": "².;"}]}
+{"template": "{ \"r\": parsecsv($.t, false, null, \"\\\"\", \"\\\\\") }", "source": {"t": "_trueé1.5e3\r\n,\n007\r\n \n.-1.5e3aa"}, "result": [{"Column0": "_trueé1.5e3"}, {"Column0": ","}, {"Column0": "007"}, {"Column0": ""}, {"Column0": ".-1.5e3aa"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \";\", \"\\\"\") }", "source": {"t": "Falsea\r"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": " .;\r\nFalseÂge xÂge x\n__b"}, "result": [{"Column0": ".", "Column1": ""}, {"Column0": "FalseÂge xÂge x", "Column1": null}, {"Column0": "__b", "Column1": null}]}
+{"template": "{ \"r\": parsecsv($.t, false, \" \", null) }", "source": {"t": ";007a1"}, "result": [{"Column0": ";007a1"}]}
+{"template": "{ \"r\": parsecsv($.t, false, \",\", null) }", "source": {"t": "-3\"\r;;\"true12.5\"\\\ré\n-a\n11\n007 \\"}, "result": [{"Column0": "-3\""}, {"Column0": ";;\"true12.5\"\ré"}, {"Column0": "-a"}, {"Column0": 11}, {"Column0": "007"}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "\n;\n²007\nnull\r\n_\\"}, "result": [{}, {}, {}, {}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "\r,"}, "result": [{}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "\"\"_.1\r\nnull\";\r\n,.1;"}, "result": [{"Column0": "_.1"}, {"Column0": "null\""}, {"Column0": ",.1"}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": ";,-3,;\"_é;b-3 \r\nb'False\"\"true"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true, \"ab\") }", "source": {"t": "_\r0072.5-3"}, "result": [{"": "0072.5-3"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \";\", null, null, \"a\", true) }", "source": {"t": "'\"\\.é\né-3null\\;"}, "result": [{"_e": "é-3null\\"}]}
+{"template": "{ \"r\": parsecsv($.t, false, \";\") }", "source": {"t": "\"1.5e3true\r-3.\"\\\"\"\"null\r\n;a1.5e32.5é"}, "result": [{"Column0": "1.5e3true\r-3.\\\"\"\"null"}, {"Column0": ""}]}
+{"template": "{ \"r\": parsecsv($.t, false, \",\", null, null, \"a;b\") }", "source": {"t": "''\"\"2.5\"\r\\11.5e3; ;\r\n\"\"';\"\".Âge x"}, "result": [{"Column0": "''\"\"2.5\""}, {"Column0": "\\11.5e3; ;"}, {"Column0": "';\"\".Âge x"}]}
+{"template": "{ \"r\": parsecsv($.t, false, \"ab\", null) }", "source": {"t": "null-\"1_\n;\\;é007'_,,;\\.;_b"}, "result": [{"Column0": "null-\"1_"}, {"Column0": ";;é007'_,,;.;_b"}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "\n\n007;²\n -_ "}, "result": [{}, {}, {}, {}]}
+{"template": "{ \"r\": parsecsv($.t, false, \";\", null) }", "source": {"t": "\"\"-3null ;"}, "result": [{"Column0": "-3null", "Column1": ""}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "1007\"\"1007nullnull\"\r\ntrue"}, "result": [{"1007_1007nullnull_": true}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "\n,\r\n\"\né\r;;1.5e3007\"\"'_\rb'\rnull\\\\Âge x"}, "result": [{}, {}]}
+{"template": "{ \"r\": parsecsv($.t, true, null) }", "source": {"t": ".\\"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "Âge x\n.Âge x;aa\n\"\r\n\r\nnullb2.5False"}, "result": [{"Column0": "Âge x"}, {"Column0": ".Âge x"}, {"Column0": "nullb2.5False"}]}
+{"template": "{ \"r\": parsecsv($.t, true, null, \"\\\"\") }", "source": {"t": "\"2.5_null\n"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true, \"ab\", \"'\") }", "source": {"t": "2.5False;²2.5trueb;,\\,False\n1.5e3;;,bnull\"\";007"}, "result": [{"25F": "1.5e3;;,bnull\"\";007", "lse225truebF": null, "lse": null}]}
+{"template": "{ \"r\": parsecsv($.t, true, \" \", \"\\\"\") }", "source": {"t": ""}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "\r._null\r Âge xb007\\False,_;,\r\na-3'False\r\n-3False"}, "result": [{}, {}, {}, {}]}
+{"template": "{ \"r\": parsecsv($.t, false, null, \"'\") }", "source": {"t": "..\"\",.²\"1.5e3\"\"nullb;-²\"\"1\"\".1;"}, "result": [{"Column0": "..\"\",.²\"1.5e3\"\"nullb", "Column1": "-²\"\"1\"\".1", "Column2": ""}]}
+{"template": "{ \"r\": parsecsv($.t, true, \"ab\", \"\\\"\", \"\", null) }", "source": {"t": "\"a\" 007 \"\"\"true\nb2.5-a,\n1\r\n007-32.5\r.-;"}, "result": [{"a_007_true": "b2.5-"}, {"a_007_true": 1}, {"a_007_true": "007-32.5"}, {"a_007_true": ".-;"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \" \", \"'\") }", "source": {"t": "1.5e3é -,;éb\n"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, false, \" \") }", "source": {"t": ";\r\n1.5e31.5e3_ 1.b1;\n,;,\"aÂge x1.5e3"}, "result": [{"Column0": ";"}, {"Column0": "1.5e31.5e3_"}, {"Column0": ",;,\"aÂge"}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "\r\n;é,\n\r\nb007.\"False1;a\n1.5e3\""}, "result": [{}, {}, {}, {}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": ",Âge x\"\"\"\""}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true, \"ab\", \"'\", \"\") }", "source": {"t": "\r\n;,"}, "result": [{}]}
+{"template": "{ \"r\": parsecsv($.t, true, \",\", null) }", "source": {"t": "\\true.é"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true, \" \", \"'\", \"\\\\\") }", "source": {"t": "_true\n \"true';a\"\";_\n\né"}, "result": [{"true": ""}, {"true": null}, {"true": "é"}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "é-3False\rb-3.é-3\r_\n1\n007-,-3\"\"true\\\r\n;"}, "result": [{"Column0": "é-3False"}, {"Column0": "b-3.é-3"}, {"Column0": "_"}, {"Column0": 1}, {"Column0": "007-,-3\"\"true"}, {"Column0": ""}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "1,\\"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true, \",\", \"'\", \"|\") }", "source": {"t": "Âge x',;null;é\r;"}, "result": [{"Age_x_": ";", "nulle": null}]}
+{"template": "{ \"r\": parsecsv($.t, false, \"ab\", null) }", "source": {"t": "\r\n\r-\nb -Âge x;_;';é"}, "result": [{}, {}, {}, {}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "\"\"1.5e3"}, "result": [{"Column0": 1500.0}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "\nFalse-3\"\";\\.."}, "result": [{}]}
+{"template": "{ \"r\": parsecsv($.t, true, \";\", \"'\") }", "source": {"t": "éb\\-2.5\n,true-31\r\n\"_true\"007\ra"}, "result": [{"eb25": ",true-31"}, {"eb25": "\"_true\"007"}, {"eb25": "a"}]}
+{"template": "{ \"r\": parsecsv($.t, false, \" \", null) }", "source": {"t": "\"\\;²';"}, "result": [{"Column0": ";²';"}]}
+{"template": "{ \"r\": parsecsv($.t, false, \",\", \"'\", \"\\\\\", \"a;b\", true) }", "source": {"t": "\n_é2.5;'1 ;-3\rtrueé"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "007007a-3\n"}, "result": [{"Column0": "007007a-3"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \",\", null) }", "source": {"t": "2.5;;\n\"\"é\rFalse1.5e3 é-3\r1.5e3007²\""}, "result": [{"25": "é"}, {"25": "False1.5e3 é-3"}, {"25": "1.5e3007²\""}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "\"007_007\\-;-3"}, "result": [{"Column0": "007_007-;-3"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \",\", null, null) }", "source": {"t": ";\\\r;Âge x\"\"-3007;\"\";;\r-31\nFalse007"}, "result": [{"": ";Âge x\"\"-3007;\"\";;"}, {"": -31}, {"": "False007"}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "Âge x\n"}, "result": [{"Column0": "Âge x"}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "-3null\n\"\"_²-3true"}, "result": [{"3null": "_²-3true"}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "\"\"nullÂge xFalseFalse\\2.52.5null\"\"'²Âge x\"'\\- \"\"\n"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "1 ²²1.5e31.5e3truenull."}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true, \";\", \"'\") }", "source": {"t": "Âge x²"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": ""}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, false, \";\", \"'\") }", "source": {"t": ",\\null"}, "result": [{"Column0": ",null"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \";\") }", "source": {"t": "Âge x\n;007False\"\";;'-"}, "result": [{"Age_x": ""}]}
+{"template": "{ \"r\": parsecsv($.t, true, \"ab\", null) }", "source": {"t": "007,true \"\"_False1;,;,;².²true2.5a_;Âge x\"Âge x\\"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, false, \"ab\") }", "source": {"t": "\"²2.5²\\\\é;; \ntruetrue\"\"False.a²b;\r_"}, "result": [{"Column0": "²2.5²\\é;; \ntruetrue\"False.a²b;\r_"}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "1.5e31.5e3null"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "²true.\n0072.5;--true007null\""}, "result": [{"2true": 72.5}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": ";\n\na007null11a\né007.';true\r\néé é"}, "result": [{"": null}, {"": null}, {"": true}, {"": null}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "nullFalse"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "007'1.5e3\"\"\"\"anull\"\nÂge x007\n\\1.5e3"}, "result": [{"007_15e3_anull_": "Âge x007"}, {"007_15e3_anull_": 1500.0}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "-3\"\"true0071.5e3\\\r\\;\n\"-3nullé"}, "result": [{"Column0": "-3\"\"true0071.5e3\r;"}, {"Column0": "-3nullé"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \";\", \"'\") }", "source": {"t": "-b\",;"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "b\";\n\"\"\r\n1\r-3"}, "result": [{"b_": "", "": null}, {"b_": 1, "": null}, {"b_": -3, "": null}]}
+{"template": "{ \"r\": parsecsv($.t, true, \"ab\") }", "source": {"t": "\r;b_\"2.5Âge x-3 -\r\n1.5e31.5e3b;"}, "result": [{}, {}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "é;.;\n\"\"\n-b1.5e3\r"}, "result": [{"e": "", "": null}, {"e": "-b1.5e3", "": null}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "1.5e3b,\\atrueb.null'_\"\"1.5e3,.-1.5e3\r\n';;\"11007"}, "result": [{"15e3batruebnull_15e315e3": "'"}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "1\\a;"}, "result": [{"Column0": "1a", "Column1": ""}]}
+{"template": "{ \"r\": parsecsv($.t, true, \",\") }", "source": {"t": "1.5e3ab,2.5;\n Âge x-3\nbnull.;\"atrue.007\r²true"}, "result": [{"15e3ab": "Âge x-3", "25": null}, {"15e3ab": "bnull.;\"atrue.007", "25": null}, {"15e3ab": "²true", "25": null}]}
+{"template": "{ \"r\": parsecsv($.t, false, null) }", "source": {"t": "\r\n -"}, "result": [{}, {}]}
+{"template": "{ \"r\": parsecsv($.t, false, \",\", null, null, null, false) }", "source": {"t": "\n-3;,False.'-\"2.5\"\";²2.51\n,a1"}, "result": [{}, {}, {}]}
+{"template": "{ \"r\": parsecsv($.t, true, \";\") }", "source": {"t": "\"'\\2.5\n;Âge x'é²,_-3,007\"\"é'00712.51.5e3b-\n"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "\"\"-\"\";é\"true"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "b1.5e3é_\n\r\r\"\"1.5e3Âge x."}, "result": [{"b15e3e": null}, {"b15e3e": null}, {"b15e3e": "1.5e3Âge x."}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "\rtrue-3."}, "result": [{}]}
+{"template": "{ \"r\": parsecsv($.t, true, \"ab\") }", "source": {"t": ";Âge x-3a007éÂge x\n\r\n1é_;a;\r\n1; null,.trueÂge x"}, "result": [{"Age_x3": null, "007eAge_x": null}, {"Age_x3": "1é_;", "007eAge_x": ";"}, {"Age_x3": "1; null,.trueÂge x", "007eAge_x": null}]}
+{"template": "{ \"r\": parsecsv($.t, false, \"ab\", \"\\\"\", null, \"a;b\", true) }", "source": {"t": "\".False²\"2.5\r\né\na\r\n\rFalse-3\r1.5e3;"}, "result": [{"Column0": ".False²2.5"}, {"Column0": "é"}, {"Column0": "F"}, {"Column0": "1.5e3;"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \"ab\", null, \"\") }", "source": {"t": "null_a;"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "Âge x\""}, "result": [{"Column0": "Âge x\""}]}
+{"template": "{ \"r\": parsecsv($.t, true, \";\", \"'\", \"\\\\\", \"a;b\") }", "source": {"t": "\"\"²False\\ -3. \r\n_;"}, "result": [{"_2False_3_": "_"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \" \") }", "source": {"t": ";\rÂge xtrue.a\"\\,;,é\"truetrue\"Âge x"}, "result": [{"": "Âge"}]}
+{"template": "{ \"r\": parsecsv($.t, false, null) }", "source": {"t": "\"\";\"  "}, "result": [{"Column0": "", "Column1": ""}]}
+{"template": "{ \"r\": parsecsv($.t, true, \",\", null, \"|\", \"a\", true) }", "source": {"t": "null1\r\n\\\naéFalse-;;2.5;1-b\r.,"}, "result": [{"null1": "\\"}, {"null1": "aéFalse-;;2.5;1-b"}, {"null1": "."}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "²\\a-3\"\"Âge x.;true1.5e31.5e3²1\""}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": ";"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true, null, null) }", "source": {"t": "\r\nb;²1.5e3nullnull\n-a007a'-2.5 007_null\""}, "result": [{}, {}]}
+{"template": "{ \"r\": parsecsv($.t, true, \"ab\", \"\\\"\", null, \"a;b\") }", "source": {"t": "\\\r,\n\r\n a\",\\"}, "result": [{"": ","}, {"": null}, {"": ""}]}
+{"template": "{ \"r\": parsecsv($.t, true, \";\", \"\\\"\") }", "source": {"t": ".\"\""}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, false, \",\", \"'\") }", "source": {"t": "False"}, "result": [{"Column0": false}]}
+{"template": "{ \"r\": parsecsv($.t, false, \" \") }", "source": {"t": "true\"2.5"}, "result": [{"Column0": "true\"2.5"}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "1.5e3b\\2.51.5e3\"é1;²²_.\r\n\rb-"}, "result": [{"15e3b2515e3_e1": null, "22": null}, {"15e3b2515e3_e1": "b-", "22": null}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "-;étrue\"\".\\,\n007null'true²-Âge x1a\\.é\n-"}, "result": [{"Column0": "-", "Column1": "étrue\"\".,"}, {"Column0": "007null'true²-Âge x1a.é", "Column1": null}, {"Column0": "-", "Column1": null}]}
+{"template": "{ \"r\": parsecsv($.t, false, \"ab\", \"'\", null) }", "source": {"t": ",\";-\\Âge x\"\n,"}, "result": [{"Column0": ",\";-\\Âge x\""}, {"Column0": ","}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "1truea\n;007é\"true\n,\",\"a.\r\n\n  __-;"}, "result": [{"Column0": "1truea"}, {"Column0": ""}, {"Column0": ",\",\"a."}, {"Column0": null}, {"Column0": "__-"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \" \") }", "source": {"t": "False;;\n.."}, "result": [{"False": ".."}]}
+{"template": "{ \"r\": parsecsv($.t, true, \";\") }", "source": {"t": "\"\"\"true1;\"2.5-2.5\n007.trueFalse"}, "result": [{"_true12525": "007.trueFalse"}]}
+{"template": "{ \"r\": parsecsv($.t, true, null, \"'\", \"\") }", "source": {"t": "2.5Âge x1\"anull\r\né-\",..\"\"-31\"\"_007Âge x"}, "result": [{"25Age_x1_anull": "é-\",..\"\"-31\"\"_007Âge x"}]}
+{"template": "{ \"r\": parsecsv($.t, false, null) }", "source": {"t": "1.5e31\r\né\r\n\r²007true²;,"}, "result": [{"Column0": 1.5e+31}, {"Column0": "é"}, {"Column0": null}, {"Column0": "²007true²"}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "\nFalse1\r\n,\n\"\\1 -,true-,;_;\n,0071\"\" \""}, "result": [{}, {}, {}, {}]}
+{"template": "{ \"r\": parsecsv($.t, true, null, null, \"\\\\\", null, true) }", "source": {"t": "\ra\n,²;\\1.5e3'b\\é\"2.5b-\"\"true'1 \"."}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true, null, null) }", "source": {"t": "trueb.\rb007;\r\ntrue-\r\n; ;1.5e3\n;'-"}, "result": [{"trueb": "b007"}, {"trueb": "true-"}, {"trueb": ""}, {"trueb": ""}]}
+{"template": "{ \"r\": parsecsv($.t, true, null) }", "source": {"t": "\"²\"a\r\na"}, "result": [{"2a": "a"}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "1.5e3-3-0072.5;\nb\"';_null2.5\"\"-3\"\\é \n; 1.5e3"}, "result": [{"15e3300725": "b\"'", "": "_null2.5\"\"-3\"é"}, {"15e3300725": "", "": 1500.0}]}
+{"template": "{ \"r\": parsecsv($.t, true, \" \", \"\\\"\", \"\", \"a;b\") }", "source": {"t": "._2.5\";²\r\n²2.5b2.5null.\nÂge xnull'007a-3\"\"_"}, "result": [{"25_2": "²2.5b2.5null."}, {"25_2": "Âge"}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "b\n';\"False.\r\nÂge x\"-\r\r\n2.5__;"}, "result": [{"Column0": "b"}, {"Column0": "'"}, {"Column0": null}, {"Column0": "2.5__"}]}
+{"template": "{ \"r\": parsecsv($.t, false, \"ab\", \"'\") }", "source": {"t": ""}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "true'\"11\n-.\n\\Âge x \\\r\nbé' -3\"\"\ra"}, "result": [{"true_11": "-."}, {"true_11": "Âge x"}, {"true_11": "bé' -3\"\""}, {"true_11": "a"}]}
+{"template": "{ \"r\": parsecsv($.t, true, null, \"\\\"\", null) }", "source": {"t": "'\nnull-31.5e3'\"é;b;-False;\r"}, "result": [{"_": "null-31.5e3'\"é"}]}
+{"template": "{ \"r\": parsecsv($.t, false, null, \"'\") }", "source": {"t": ""}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true, \",\", \"'\", null) }", "source": {"t": ";_2.5;\\\r\n_'-,\"007nulltrue \"2.5False\r\n"}, "result": [{"25": "_'-"}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "a\\Âge x\n\\;é;\"\"truenull"}, "result": [{"Column0": "aÂge x"}, {"Column0": ";é"}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "\r;;\"1²\"true;;2.5__;\na\\"}, "result": [{}, {}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "Âge x"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "\"\"False\"\r_;007\\\nba';²\"\"\n\rtrue-"}, "result": [{"Column0": "False\""}, {"Column0": "_"}, {"Column0": null}, {"Column0": "true-"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \"ab\", \"'\", \"\\\\\") }", "source": {"t": "a\"Âge x"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "\\a\"\"1,\n  _null, _\\b False1.5e3truebéa"}, "result": [{"a_1": "_null, _b False1.5e3truebéa"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \",\") }", "source": {"t": "b\"é False2.5\n\\"}, "result": [{"b_e_False25": ""}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": ";éb'007;²\nÂge x1bbÂge x1.5e3 _;Âge x"}, "result": [{"Column0": "", "Column1": "éb'007", "Column2": "²"}, {"Column0": "Âge x1bbÂge x1.5e3 _", "Column1": "Âge x", "Column2": null}]}
+{"template": "{ \"r\": parsecsv($.t, true, \";\", \"\\\"\", \"\\\\\") }", "source": {"t": "nullé\ntrue\"\"\"\"\r\\\r\nÂge x\\ ;aFalsetrueÂge x²1_1.5e3;\"\""}, "result": [{"nulle": "true\"\"\"\""}, {"nulle": ""}, {"nulle": "Âge x"}]}
+{"template": "{ \"r\": parsecsv($.t, false, \" \") }", "source": {"t": "1.5e3\\"}, "result": [{"Column0": 1500.0}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "1.5e32.5False"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": ""}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true, \";\") }", "source": {"t": "\n\"2.5Âge x2.5';\\"}, "result": [{}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "-,\n007\r;,\r\n_"}, "result": [{"Column0": "-,"}, {"Column0": "007"}, {"Column0": ""}, {"Column0": "_"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \",\") }", "source": {"t": "False_true\"\";007;a"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, false, \"ab\", \"\\\"\") }", "source": {"t": "1;-32.5.a\r\ntrue.Âge x1.trueb"}, "result": [{"Column0": "1;-32.5.", "Column1": ""}, {"Column0": "true.Âge x1.trueb", "Column1": null}]}
+{"template": "{ \"r\": parsecsv($.t, true, \" \", \"'\") }", "source": {"t": "é\"\"\"\"007;"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, false, \";\", null, \"\\\\\", null) }", "source": {"t": "true;Âge x²FalseÂge x\"\"nulla;\r\n-3\\\"\"-;;;null"}, "result": [{"Column0": true, "Column1": "Âge x²FalseÂge x\"\"nulla", "Column2": ""}, {"Column0": "-3\"\"-", "Column1": "", "Column2": ""}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "a007"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "; null False;007-31é"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "\r;FalseÂge xnull;\n.\r\n\";\\²"}, "result": [{}, {}, {}]}
+{"template": "{ \"r\": parsecsv($.t, true, \",\", null, \"\\\\\") }", "source": {"t": "b1.5e3ébbnull\n\r\"_;007.2.5\"b\néb\r\n\";"}, "result": [{"b15e3ebbnull": null}, {"b15e3ebbnull": "_;007.2.5b"}, {"b15e3ebbnull": "éb"}, {"b15e3ebbnull": ";"}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "\n"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, false, \" \") }", "source": {"t": "-3\"_\"2.5007;'é1\n2.5;\"\na1\n"}, "result": [{"Column0": "-3\"_\"2.5007;'é1"}, {"Column0": "2.5;\""}, {"Column0": "a1"}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "a\n\n1;;"}, "result": [{"Column0": "a"}, {"Column0": null}, {"Column0": 1}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "null\n2.5²\";',\"Âge x\r\n-\"null1\"_\"'-;a';\r\n"}, "result": [{"null": "2.5²\""}, {"null": "-\"null1\"_\"'-"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \";\", \"'\", \"|\", \"a;b\") }", "source": {"t": "_b \n-,-_-nulléFalse\n"}, "result": [{"b_": "-,-_-nulléFalse"}]}
+{"template": "{ \"r\": parsecsv($.t, false, null) }", "source": {"t": ";-null \n1.5e3Âge x truetruetrue;,\r²\r\n\"\"\n007a ;é\r\r"}, "result": [{"Column0": "", "Column1": "-null"}, {"Column0": "1.5e3Âge x truetruetrue", "Column1": ","}, {"Column0": "²", "Column1": null}, {"Column0": "", "Column1": null}, {"Column0": "007a", "Column1": "é"}, {"Column0": null, "Column1": null}]}
+{"template": "{ \"r\": parsecsv($.t, false, null, \"'\") }", "source": {"t": "\"\" \"null2.5\r\n\n\"²"}, "result": [{"Column0": "\"\" \"null2.5"}, {"Column0": null}, {"Column0": "\"²"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \" \", null) }", "source": {"t": "Âge x'-\\Âge x\"bé\"\"null;"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true, \"ab\") }", "source": {"t": "_.é1.5e31.5e31.5e3;\r\r\n-;.Âge x;null;\n1.5e3"}, "result": [{"e15e315e315e3": null}, {"e15e315e315e3": "-;.Âge x;null;"}, {"e15e315e315e3": 1500.0}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "é2.5\n,b,\"_1b'"}, "result": [{"e25": ",b,\"_1b'"}]}
+{"template": "{ \"r\": parsecsv($.t, false, \"ab\") }", "source": {"t": "''2.5;\"\"\\;;\"\n;';\r1.5e3; _é\r\n²FalsetrueÂge x"}, "result": [{"Column0": "''2.5;\"\";;\""}, {"Column0": ";';"}, {"Column0": "1.5e3; _é"}, {"Column0": "²F"}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": ";\n"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true, null, null) }", "source": {"t": "nulltrue;\n;\n\"\\\\\r1_\\"}, "result": [{"nulltrue": "", "": ""}, {"nulltrue": "\\\r1_", "": null}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "\",007;Falseé_007.False"}, "result": [{"Column0": ",007;Falseé_007.False"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \" \") }", "source": {"t": "a\rnull.-\\\né_;a\r\n²a\n\n0071.5e3 \\  aÂge x"}, "result": [{"a": "null.-\né_;a"}, {"a": "²a"}, {"a": null}, {"a": 71500.0}]}
+{"template": "{ \"r\": parsecsv($.t, true, null, \"\\\"\", \"|\", \"a\", true) }", "source": {"t": "_;\n"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, false, \" \", \"'\") }", "source": {"t": "Âge x\n1b-3\"²1é_"}, "result": [{"Column0": "Âge", "Column1": "x"}, {"Column0": "1b-3\"²1é_", "Column1": null}]}
+{"template": "{ \"r\": parsecsv($.t, true, \";\") }", "source": {"t": "é2.51.5e3Falsebb'1.5e3,\r\n_true''';\"b"}, "result": [{"e2515e3Falsebb_15e3": "_true'''"}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "a1.5e3"}, "result": [{"Column0": "a1.5e3"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \",\", \"\\\"\") }", "source": {"t": "Âge x\r.\"007null2.5bé"}, "result": [{"Age_x": ".\"007null2.5bé"}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "00711b\r\r\n; ',.1\\\\-3\"007"}, "result": [{"Column0": "00711b"}, {"Column0": null}, {"Column0": ""}]}
+{"template": "{ \"r\": parsecsv($.t, false, \",\", null) }", "source": {"t": "\"\"-,;\n"}, "result": [{"Column0": "-", "Column1": ";"}]}
+{"template": "{ \"r\": parsecsv($.t, true, null, \"\\\"\", \"|\") }", "source": {"t": "truenull\n² ,.\\ \n\r\n\"\r0072.5False;.\\;-3"}, "result": [{"truenull": "² ,.\\"}, {"truenull": null}, {"truenull": "0072.5False;.\\;-3"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \"ab\") }", "source": {"t": "Âge xÂge x\r\n;a\\'1\"\rÂge x\nÂge x."}, "result": [{"Age_xAge_x": ";"}, {"Age_xAge_x": "Âge x"}, {"Age_xAge_x": "Âge x."}]}
+{"template": "{ \"r\": parsecsv($.t, true, \",\") }", "source": {"t": "\"2.5\"bÂge x1b\"\"\"null\r\n-3a12.5é\r;_2.5,_é-"}, "result": [{"25bAge_x1b_null": "-3a12.5é"}, {"25bAge_x1b_null": ";_2.5"}]}
+{"template": "{ \"r\": parsecsv($.t, false, \";\", \"'\") }", "source": {"t": "é_\n2.5'1Âge xé"}, "result": [{"Column0": "é_"}, {"Column0": "2.5'1Âge xé"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \";\") }", "source": {"t": ";'2.5\"\"\r\n-32.5-b'Falseéé1.5e3\n\n\"\"2.5\r\n\"\";--"}, "result": [{"": "-32.5-b'Falseéé1.5e3", "_25_": null}, {"": null, "_25_": null}, {"": 2.5, "_25_": null}, {"": "", "_25_": "--"}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": ";\né\n2.5\"\"btrue².1.5e3-3\"Âge xFalse11.5e3False;_\"."}, "result": [{"": null}, {"": "_\"."}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": ",;\"\"'-null2.5\nFalse'\r007Âge x"}, "result": [{"Column0": ",", "Column1": "'-null2.5"}, {"Column0": "False'", "Column1": null}, {"Column0": "007Âge x", "Column1": null}]}
+{"template": "{ \"r\": parsecsv($.t, true, \" \") }", "source": {"t": "',nullÂge xa\r"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, false, \" \", \"'\") }", "source": {"t": ";null;\",éÂge x_007aa-3null-\r"}, "result": [{"Column0": ";null;\",éÂge", "Column1": "x_007aa-3null-"}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": ".-2.5False"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true, \";\", null) }", "source": {"t": "\n\r\r\na-3,;,\\b2.5;_\n null1"}, "result": [{}, {}, {}, {}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "\"true,a.\n-3b_\"\n.  ;a\n' "}, "result": [{"truea3b": "."}, {"truea3b": "'"}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "b\";1.5e3.\"-3é\"\"-3\"007007true\n;é\"\"éé\"\"False\";"}, "result": [{"b_": "", "15e3_3e_3_007007true": "é\"\"éé\"\"False\""}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "ééba\"\",-3;null1,_False"}, "result": [{"Column0": "ééba\"\",-3", "Column1": "null1,_False"}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "\r\n2.5;\"nullnullnullÂge xFalseé_Âge x\"\","}, "result": [{}]}
+{"template": "{ \"r\": parsecsv($.t, true, \",\", null) }", "source": {"t": "-3;Âge x"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true, \";\", null, \"\", \"a;b\", true) }", "source": {"t": ""}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true, null, \"\\\"\") }", "source": {"t": "\"\r\n2.5\"null²\\;_\r_\"true ;null;\ra,\\"}, "result": [{"25null2": "_\"true"}, {"25null2": "a,"}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "é"}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, true, null, \"'\") }", "source": {"t": "1;\nb,\"\""}, "result": [{"1": "b,\"\"", "": null}]}
+{"template": "{ \"r\": parsecsv($.t, false, \";\", \"\\\"\", null, \"a\", true) }", "source": {"t": "1.5e3  \"\";a;Falsetrue\n. Âge x\"\"_é\r null\\\";trueb;"}, "result": [{"Column0": "1.5e3  \"\"", "Column1": "a", "Column2": "Falsetrue"}, {"Column0": ". Âge x\"\"_é"}, {"Column0": "null\\\"", "Column1": "trueb"}]}
+{"template": "{ \"r\": parsecsv($.t, false, \";\", null) }", "source": {"t": "é² _.²\r'\\a2.5"}, "result": [{"Column0": "é² _.²"}, {"Column0": "'a2.5"}]}
+{"template": "{ \"r\": parsecsv($.t, true, \";\") }", "source": {"t": "b-,a\rFalse,007;  1\"'\n;.\"1.5e3"}, "result": [{"ba": "False,007"}, {"ba": ""}]}
+{"template": "{ \"r\": parsecsv($.t, false, \"ab\", \"'\", null, \"a;b\") }", "source": {"t": "1.5e3\r'ba-Falsea-true1\n,,\n'1.5e3 -\\"}, "result": [{"Column0": 1500.0}, {"Column0": "ba-Falsea-true1\n,,\n1.5e3 -\\"}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": " nulltrue;'aÂge x²\n 1.5e32.5\"\"²\"'False '\ré'a\r\n2.5"}, "result": [{"_nulltrue": "1.5e32.5\"\"²\"'False '", "_aAge_x2": null}, {"_nulltrue": "é'a", "_aAge_x2": null}, {"_nulltrue": 2.5, "_aAge_x2": null}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "_;1"}, "result": [{"Column0": "_", "Column1": 1}]}
+{"template": "{ \"r\": parsecsv($.t, true, \"ab\", null) }", "source": {"t": "true\n\""}, "result": [{"true": ""}]}
+{"template": "{ \"r\": parsecsv($.t, false, null, null) }", "source": {"t": "_true 2.5 1null\r\n²007'Âge xnull,-3\ré1\"\" ;"}, "result": [{"Column0": "_true 2.5 1null"}, {"Column0": "²007'Âge xnull,-3"}, {"Column0": "é1\"\""}]}
+{"template": "{ \"r\": parsecsv($.t, true, \";\") }", "source": {"t": "\r\nÂge x,,007\nFalseÂge xÂge xÂge x²False\"\"-3²2.5\r\nÂge x"}, "result": [{}, {}, {}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "trueÂge x_\nFalseÂge x\r-.\r\n.²null\\²\r.;1é"}, "result": [{"Column0": "trueÂge x_"}, {"Column0": "FalseÂge x"}, {"Column0": "-."}, {"Column0": ".²null²"}, {"Column0": "."}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": " -3-;."}, "result": []}
+{"template": "{ \"r\": parsecsv($.t, false, \" \", \"'\") }", "source": {"t": ";é\"\\\r\n"}, "result": [{"Column0": ";é\""}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "007ba"}, "result": [{"Column0": "007ba"}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": "\\é²a1²\n;é.é\r;\n\néaa\nÂge xb;\r\nba"}, "result": [{"Column0": "é²a1²"}, {"Column0": ""}, {"Column0": ""}, {"Column0": null}, {"Column0": "éaa"}, {"Column0": "Âge xb"}, {"Column0": "ba"}]}
+{"template": "{ \"r\": parsecsv($.t, false, null, null, \"\\\\\", \"a;b\", true) }", "source": {"t": ";\"Âge x\r.null;;\n\"\"\"\"\"\r1.5e31b1007true-3\n2.5-3\"\""}, "result": [{"Column1": "Âge x\r.null;;\n\"\""}, {"Column0": "1.5e31b1007true-3"}, {"Column0": "2.5-3\"\""}]}
+{"template": "{ \"r\": parsecsv($.t, false, \"ab\") }", "source": {"t": "\";;,b\"\"\""}, "result": [{"Column0": ";;,b\""}]}
+{"template": "{ \"r\": parsecsv($.t, true, \";\", \"\\\"\") }", "source": {"t": "-3a\r\"\"_\n1;\r²,\r;null1Âge x2.5"}, "result": [{"3a": "_"}, {"3a": 1}, {"3a": "²,"}, {"3a": ""}]}
+{"template": "{ \"r\": parsecsv($.t, false) }", "source": {"t": ";007,\"1true\r\n\"\"é;\n\nb²a2.51.5e3"}, "result": [{"Column0": "", "Column1": "007,\"1true"}, {"Column0": "é", "Column1": ""}, {"Column0": null, "Column1": null}, {"Column0": "b²a2.51.5e3", "Column1": null}]}
+{"template": "{ \"r\": parsecsv($.t, true) }", "source": {"t": "éé2.5²;0071null"}, "result": []}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#M;1;2;\n#DEF;B;c;d;\nA;;\nA;;\n#DEF;x:A;id;n\nB;2;y;\n", "source": {"r": null}, "result": {"A": [{}], "B": [{"c": "2", "d": "y"}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "C;z;w\nD;4\nD;4\n#DEF;C;e\n", "source": {"r": "A:B|C"}, "result": {"D": [{}, {}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "c;q\r\n#END\n#DEF;x:A;id;n\n", "source": {"r": "A:A|B"}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "A;1;x\nB;3\nc;q\r\nD;4\nA;;\nA;;\nA;;\nC;z;w\n\n", "source": {"r": "a: b ; b:c|a"}, "result": {"B": [{"C": [{}]}], "D": [{}], "A": [{}, {}, {}], "C": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "c;q\r\nB;2;y;\nA;;\n#DEF;C;e\n\n\nB;3\n#END\nB;3\nB;3\n", "source": {"r": "a: b ; b:c|a"}, "result": {"B": [{"A": [{"B": [{}]}]}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#DEF;C;e\nA;;\nC;z;w\n#END\nc;q\r\n#DEF;x:A;id;n\nc;q\r\n\n", "source": {"r": null}, "result": {"C": [{"e": "z"}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "A;1;x\n#DEF;x:A;id;n\n#DEF;C;e\n#DEF;x:A;id;n\n#DEF;B;c;d;\nB;3\n\nA;1;x\n#DEF;B;c;d;\nc;q\r\nC;z;w\n#DEF;C;e\n", "source": {"r": ""}, "result": {"B": [{"c": "3"}], "A": [{"id": "1", "n": "x"}], "C": [{"e": "q"}, {"e": "z"}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#M;1;2;\n", "source": {"r": "A:B;B:C"}, "result": null}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "A;;\n#M;1;2;\n", "source": {"r": "a: b ; b:c|a"}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "C;z;w\n", "source": {"r": "A:A|B"}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "c;q\r\n#DEF;x:A;id;n\nA;1;x\n#DEF;B;c;d;\nC;z;w\n#DEF;C;e\n", "source": {"r": "A:B;B:C"}, "result": {"A": [{"id": "1", "n": "x"}], "C": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "#DEF;x:A;id;n\n\n#M;1;2;\nB;3\nA;1;x\n#END\nD;4\n\nA;1;x\nA;;\n", "source": {"r": "A:A|B"}, "result": {"A": [{"id": "1", "n": "x"}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "A;1;x\nC;z;w\n#DEF;x:A;id;n\n\n", "source": {"r": ""}, "result": {"C": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "B;2;y;\nC;z;w\nc;q\r\nD;4\n#DEF;C;e\n#END\nA;1;x\nB;3\nC;z;w\n", "source": {"r": "A:A|B"}, "result": {"C": [{}, {}], "D": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "B;3\nC;z;w\nB;2;y;\n", "source": {"r": "A:A|B"}, "result": {"C": [{}], "B": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "#DEF;C;e\nB;2;y;\n#M;1;2;\n#DEF;x:A;id;n\n\n#M;1;2;\nB;3\n\n", "source": {"r": "A:B|C"}, "result": {"B": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#DEF;C;e\nA;;\nD;4\nc;q\r\n#DEF;B;c;d;\n#M;1;2;\nc;q\r\n#DEF;C;e\nc;q\r\nc;q\r\n#M;1;2;\n", "source": {"r": null}, "result": {"D": [{}], "C": [{"e": "q"}, {"e": "q"}, {"e": "q"}, {"e": "q"}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "#M;1;2;\n#END\n\nA;1;x\nA;;\nC;z;w\nD;4\n", "source": {"r": null}, "result": null}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#M;1;2;\nD;4\nC;z;w\nc;q\r\n#M;1;2;\n#DEF;x:A;id;n\nA;;\n", "source": {"r": "A:B|C"}, "result": {"C": [{}, {}], "A": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "D;4\n", "source": {"r": null}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "#END\nC;z;w\n", "source": {"r": "A:B;B:C"}, "result": null}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#M;1;2;\n#DEF;C;e\n#M;1;2;\n", "source": {"r": "A:B;B:C"}, "result": null}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "B;3\n", "source": {"r": "A:B|C"}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "B;3\nC;z;w\n#M;1;2;\nC;z;w\n#M;1;2;\n#M;1;2;\nB;3\n#M;1;2;\n\nB;2;y;\nB;3\n", "source": {"r": null}, "result": {"C": [{}, {}], "B": [{}, {}, {}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "A;;\n", "source": {"r": "A:B|C"}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "\n#DEF;C;e\n#M;1;2;\nA;1;x\n#M;1;2;\nA;1;x\n#END\nc;q\r\n#END\nD;4\nC;z;w\n#DEF;C;e\n", "source": {"r": "A:A|B"}, "result": {"A": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "c;q\r\nB;2;y;\n", "source": {"r": "A:B|C"}, "result": {"B": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "A;1;x\n#DEF;B;c;d;\nB;3\n\nB;2;y;\n#END\n#DEF;C;e\n#M;1;2;\nA;1;x\nc;q\r\n", "source": {"r": "A:A|B"}, "result": {"B": [{"c": "3", "d": ""}, {"c": "2", "d": "y"}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "c;q\r\nA;1;x\nB;2;y;\nA;;\nc;q\r\nC;z;w\n\n#DEF;C;e\nD;4\nB;2;y;\n\n", "source": {"r": "a: b ; b:c|a"}, "result": {"A": [{"B": [{"A": [{}], "C": [{}, {}]}]}], "D": [{}], "B": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "C;z;w\n#DEF;x:A;id;n\n\nA;;\n#M;1;2;\n#END\n#DEF;x:A;id;n\n#DEF;x:A;id;n\n", "source": {"r": "A:A|B"}, "result": {"A": [{"id": "", "n": ""}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#DEF;C;e\nc;q\r\n\n#M;1;2;\nB;2;y;\nB;3\nA;;\n", "source": {"r": ""}, "result": {"B": [{}, {}], "A": [{}], "e": "q", "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "B;2;y;\nA;;\n", "source": {"r": "A:B;B:C"}, "result": {"A": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "A;;\n#END\n#DEF;x:A;id;n\nA;1;x\n\n#END\n", "source": {"r": null}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "A;1;x\nA;1;x\n", "source": {"r": "A:A|B"}, "result": {"A": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "A;;\nB;3\n#M;1;2;\n#M;1;2;\n#M;1;2;\n#M;1;2;\nD;4\nA;1;x\n\n", "source": {"r": "a: b ; b:c|a"}, "result": {"B": [{}], "D": [{}], "A": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "#DEF;B;c;d;\n#END\nB;2;y;\n#DEF;C;e\n\n", "source": {"r": "A:B;B:C"}, "result": null}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "#DEF;x:A;id;n\nC;z;w\nD;4\n#M;1;2;\n\n#DEF;x:A;id;n\n#DEF;C;e\n", "source": {"r": "a: b ; b:c|a"}, "result": {"D": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "A;1;x\n#END\nA;;\n#END\nB;2;y;\n#M;1;2;\nD;4\nA;;\nC;z;w\n#DEF;C;e\n#M;1;2;\nc;q\r\n", "source": {"r": null}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "c;q\r\n#DEF;B;c;d;\n#DEF;C;e\n\nC;z;w\nA;1;x\n", "source": {"r": "A:B;B:C"}, "result": {"C": [{"e": "z"}], "A": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "#M;1;2;\nA;1;x\nA;1;x\nB;2;y;\n", "source": {"r": ""}, "result": {"A": [{}], "B": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "#DEF;C;e\nc;q\r\n", "source": {"r": "a: b ; b:c|a"}, "result": {"e": "q", "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#M;1;2;\n#END\nc;q\r\nB;2;y;\nB;3\n\n#END\n#DEF;x:A;id;n\nB;2;y;\n#M;1;2;\nA;;\n", "source": {"r": null}, "result": null}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#M;1;2;\n#DEF;x:A;id;n\n\n", "source": {"r": ""}, "result": null}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#DEF;x:A;id;n\nD;4\n#DEF;x:A;id;n\n", "source": {"r": "a: b ; b:c|a"}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "B;3\nA;;\nB;3\n#DEF;C;e\n#DEF;x:A;id;n\n#M;1;2;\n#M;1;2;\n", "source": {"r": "A:B|C"}, "result": {"A": [{"B": [{}]}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#DEF;x:A;id;n\nA;;\n", "source": {"r": null}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#END\n#DEF;C;e\nA;;\nA;;\n#DEF;x:A;id;n\nC;z;w\nB;3\nA;1;x\n#M;1;2;\n#END\n#M;1;2;\n", "source": {"r": "A:B;B:C"}, "result": null}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#DEF;B;c;d;\nA;;\n\n#END\n\nA;1;x\nB;3\n#END\n#M;1;2;\nc;q\r\nB;2;y;\n", "source": {"r": "a: b ; b:c|a"}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "B;2;y;\nc;q\r\n#DEF;x:A;id;n\n", "source": {"r": "A:A|B"}, "result": {"C": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "B;2;y;\nB;2;y;\nB;3\nC;z;w\n#DEF;C;e\n\nB;2;y;\n", "source": {"r": "A:A|B"}, "result": {"B": [{}, {}, {}], "C": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "A;1;x\n#M;1;2;\n#END\n#DEF;C;e\n", "source": {"r": "A:B|C"}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#M;1;2;\nB;3\n#M;1;2;\n#M;1;2;\nA;;\nB;2;y;\n#DEF;B;c;d;\n", "source": {"r": "A:A|B"}, "result": {"A": [{"B": [{}]}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#DEF;C;e\n#DEF;B;c;d;\n", "source": {"r": null}, "result": null}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#DEF;B;c;d;\n#DEF;x:A;id;n\nA;1;x\n#DEF;B;c;d;\nB;3\n#END\nB;3\n", "source": {"r": "A:B|C"}, "result": {"B": [{"c": "3"}], "id": "1", "n": "x", "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "D;4\nC;z;w\n#DEF;C;e\n#DEF;C;e\nB;3\nA;1;x\n#DEF;B;c;d;\n#DEF;x:A;id;n\n#DEF;B;c;d;\n", "source": {"r": "a: b ; b:c|a"}, "result": {"C": [{}], "B": [{"A": [{}]}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#DEF;B;c;d;\n\n#M;1;2;\nA;;\nA;1;x\n\n\nD;4\n#DEF;B;c;d;\n#END\n", "source": {"r": null}, "result": {"A": [{}], "D": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#DEF;B;c;d;\n#M;1;2;\nc;q\r\n#DEF;x:A;id;n\n#END\n", "source": {"r": "A:B;B:C"}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "c;q\r\nD;4\n#END\n#END\nB;3\nc;q\r\nD;4\n#DEF;x:A;id;n\n#M;1;2;\nD;4\nC;z;w\n#DEF;x:A;id;n\n", "source": {"r": null}, "result": {"D": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "A;1;x\nB;2;y;\n", "source": {"r": "A:A|B"}, "result": {"B": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "A;;\n#DEF;C;e\nB;3\nA;;\n", "source": {"r": null}, "result": {"B": [{}], "A": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "A;1;x\nC;z;w\n#DEF;x:A;id;n\n#DEF;B;c;d;\n\n", "source": {"r": null}, "result": {"C": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "c;q\r\nA;1;x\nD;4\n#DEF;B;c;d;\n#M;1;2;\n\nB;2;y;\n", "source": {"r": "a: b ; b:c|a"}, "result": {"A": [{}], "D": [{}], "B": [{"c": "2", "d": "y"}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "#DEF;x:A;id;n\nB;2;y;\n", "source": {"r": ""}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "\n#DEF;B;c;d;\n#DEF;C;e\nc;q\r\n#DEF;B;c;d;\nD;4\n#M;1;2;\n#DEF;B;c;d;\n", "source": {"r": null}, "result": {"D": [{}], "e": "q", "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "#M;1;2;\n", "source": {"r": "A:B;B:C"}, "result": null}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "#M;1;2;\n#DEF;C;e\nA;;\n#DEF;B;c;d;\nA;1;x\n\nA;1;x\n", "source": {"r": null}, "result": {"A": [{}, {}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "C;z;w\nB;3\n\n\n#DEF;x:A;id;n\nC;z;w\n#DEF;B;c;d;\nB;3\n#M;1;2;\n#DEF;C;e\n#DEF;B;c;d;\nB;2;y;\n", "source": {"r": null}, "result": {"B": [{}, {"c": "3", "d": ""}, {"c": "2", "d": "y"}], "C": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#END\n#END\nA;;\n#DEF;C;e\nB;2;y;\n", "source": {"r": null}, "result": null}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "D;4\nC;z;w\nA;1;x\nc;q\r\nB;3\n#END\nA;1;x\n#DEF;C;e\nB;2;y;\nC;z;w\nB;3\nB;3\n", "source": {"r": "A:B|C"}, "result": {"C": [{}], "A": [{"C": [{}], "B": [{}]}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "A;;\n#DEF;B;c;d;\n", "source": {"r": ""}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "c;q\r\n#END\n#END\nc;q\r\nA;1;x\nc;q\r\nA;1;x\n#M;1;2;\n#DEF;x:A;id;n\n\nC;z;w\n", "source": {"r": "a: b ; b:c|a"}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "B;2;y;\nC;z;w\n#END\n#DEF;B;c;d;\n#DEF;x:A;id;n\n", "source": {"r": "A:A|B"}, "result": {"C": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "B;2;y;\nD;4\n", "source": {"r": "A:B|C"}, "result": {"D": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "c;q\r\nA;1;x\n#DEF;B;c;d;\n#M;1;2;\n#DEF;B;c;d;\nB;3\n#END\nA;;\n", "source": {"r": "A:A|B"}, "result": {"A": [{"B": [{"c": "3"}]}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "B;3\nB;3\nC;z;w\n#DEF;x:A;id;n\n", "source": {"r": "A:B;B:C"}, "result": {"B": [{"C": [{}]}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#M;1;2;\n", "source": {"r": "A:B;B:C"}, "result": null}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#M;1;2;\nB;3\n#END\nc;q\r\n#DEF;C;e\nD;4\n", "source": {"r": null}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "A;1;x\nc;q\r\n#END\nB;2;y;\n#END\n#END\nB;2;y;\nA;1;x\nD;4\n#M;1;2;\n", "source": {"r": null}, "result": {"C": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "\n#M;1;2;\nA;1;x\n#M;1;2;\nA;1;x\n#DEF;C;e\nA;;\n", "source": {"r": ""}, "result": {"A": [{}, {}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "C;z;w\n#DEF;B;c;d;\nc;q\r\nB;2;y;\n", "source": {"r": "A:B;B:C"}, "result": {"C": [{}], "B": [{"c": "2", "d": "y"}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "#DEF;B;c;d;\n\nC;z;w\n#END\nc;q\r\n#DEF;C;e\n#DEF;B;c;d;\n#DEF;C;e\nA;1;x\n", "source": {"r": "A:A|B"}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "\nc;q\r\nB;3\n#DEF;B;c;d;\nC;z;w\n#DEF;B;c;d;\n", "source": {"r": "a: b ; b:c|a"}, "result": {"B": [{"C": [{}]}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "B;3\n#DEF;x:A;id;n\n", "source": {"r": "A:A|B"}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#DEF;x:A;id;n\nC;z;w\n#DEF;x:A;id;n\nB;3\nA;;\nA;;\nA;1;x\nD;4\nB;3\n\nB;3\n", "source": {"r": "A:A|B"}, "result": {"B": [{}, {}, {}], "A": [{"A": [{"A": [{"id": "1", "n": "x"}]}]}], "D": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "A;1;x\nA;;\n#DEF;x:A;id;n\nC;z;w\n", "source": {"r": ""}, "result": {"A": [{}], "C": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#END\nD;4\nB;3\n#END\n#DEF;x:A;id;n\n\nB;2;y;\n\nc;q\r\n", "source": {"r": "a: b ; b:c|a"}, "result": null}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "A;;\nB;3\nc;q\r\nB;3\nc;q\r\n#M;1;2;\n\nA;1;x\nB;3\n", "source": {"r": null}, "result": {"B": [{}, {}, {}], "C": [{}, {}], "A": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "D;4\n\n\nA;;\n#DEF;x:A;id;n\nB;2;y;\nA;;\n", "source": {"r": null}, "result": {"A": [{}, {"id": "", "n": ""}], "B": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "A;1;x\n", "source": {"r": "A:B|C"}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "B;3\n#DEF;x:A;id;n\nD;4\n#DEF;B;c;d;\nc;q\r\nB;2;y;\n#DEF;x:A;id;n\nD;4\n#DEF;x:A;id;n\n\nC;z;w\n", "source": {"r": "A:A|B"}, "result": {"D": [{}, {}], "C": [{}, {}], "B": [{"c": "2", "d": "y"}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "#DEF;x:A;id;n\nB;3\n", "source": {"r": "A:A|B"}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "#DEF;C;e\n\nA;1;x\n#DEF;x:A;id;n\n#DEF;x:A;id;n\n", "source": {"r": "A:B;B:C"}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#END\nD;4\nB;2;y;\nB;3\n#END\n\n#DEF;C;e\n#DEF;B;c;d;\nC;z;w\n", "source": {"r": "A:B;B:C"}, "result": null}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "#END\nc;q\r\n#M;1;2;\nA;1;x\nA;1;x\n", "source": {"r": "a: b ; b:c|a"}, "result": null}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#DEF;B;c;d;\n", "source": {"r": "A:B;B:C"}, "result": null}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#DEF;B;c;d;\n\n#DEF;B;c;d;\n", "source": {"r": "A:B|C"}, "result": null}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "A;1;x\n#END\n\nC;z;w\nB;3\n", "source": {"r": "A:B;B:C"}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", false) }", "file": "#DEF;B;c;d;\n#M;1;2;\nD;4\n\n#END\nA;;\nD;4\nB;2;y;\n#M;1;2;\nC;z;w\nB;3\n#END\n", "source": {"r": "a: b ; b:c|a"}, "result": {"_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "#M;1;2;\nB;2;y;\n#DEF;B;c;d;\nB;2;y;\nD;4\nc;q\r\n\n\n", "source": {"r": "A:B;B:C"}, "result": {"B": [{"c": "2", "d": "y"}], "D": [{}], "C": [{}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8", "M": "1;2"}}}
+{"template": "{ \"r\": loadmcsv($.p, $.r, \"utf-8\", true) }", "file": "C;z;w\nD;4\nA;;\n#DEF;C;e\n#DEF;x:A;id;n\nB;3\n\n", "source": {"r": "a: b ; b:c|a"}, "result": {"D": [{}], "A": [{"B": [{}]}], "_metadatas": {"_encodingFile": "utf-8", "_encodingFileBody": "utf-8"}}}
