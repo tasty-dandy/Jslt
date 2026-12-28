@@ -84,7 +84,7 @@
   <main>
     <div class="panel">
       <label for="template">Template jslt</label>
-      <jslt-editor id="template" catalog-url="api/functions" hints></jslt-editor>
+      <jslt-editor id="template" hints></jslt-editor>
     </div>
     <div class="panel">
       <label for="source">JSON source</label>
@@ -124,7 +124,10 @@
     </details>
   </main>
 
-  <script>
+  <script type="module">
+    // Le serveur et la page statique livrent chacun leur `engine.js`.
+    import { call } from "./engine.js";
+
     const DEFAULT_TEMPLATE = '{\n  "name": $.user.name,\n  "year": $.user.age + 1\n}';
     const DEFAULT_SOURCE = '{\n  "user": { "name": "Alice", "age": 30 }\n}';
 
@@ -181,17 +184,12 @@
       $run.disabled = true;
       $output.classList.remove("error");
       try {
-        const resp = await fetch("api/transform", {
-          method: "POST",
-          headers: { "content-type": "application/json" },
-          body: JSON.stringify({ template: $template.value, source: $source.value }),
-        });
-        const data = await resp.json();
-        if (resp.ok) {
+        const { ok, data } = await call("transform", { template: $template.value, source: $source.value });
+        if (ok) {
           $output.textContent = JSON.stringify(data.result, null, 2);
         } else {
           $output.classList.add("error");
-          $output.textContent = data.error || "Erreur HTTP " + resp.status;
+          $output.textContent = data.error;
         }
       } catch (e) {
         $output.classList.add("error");
@@ -209,7 +207,7 @@
     // --- exemples ------------------------------------------------------------
     async function loadExamples() {
       try {
-        const { examples } = await (await fetch("api/examples")).json();
+        const { examples } = (await call("examples")).data;
         for (const [i, ex] of examples.entries()) {
           const opt = document.createElement("option");
           opt.value = String(i);
@@ -226,8 +224,8 @@
     let catalog = [];
     async function loadFunctions() {
       try {
-        const data = await (await fetch("api/functions")).json();
-        catalog = data.functions || [];
+        catalog = (await call("functions")).data.functions;
+        $template.setCatalog(catalog);
         renderFunctions();
       } catch {
         /* référence indisponible */
@@ -283,16 +281,15 @@
     async function trace() {
       const break_functions = $bpFuncs.value.split(",").map((s) => s.trim()).filter(Boolean);
       try {
-        const resp = await fetch("api/debug", {
-          method: "POST",
-          headers: { "content-type": "application/json" },
-          body: JSON.stringify({ template: $template.value, source: $source.value, break_functions }),
+        const { ok, data } = await call("debug", {
+          template: $template.value,
+          source: $source.value,
+          break_functions,
         });
-        const data = await resp.json();
-        if (!resp.ok) {
+        if (!ok) {
           dbgSteps = [];
           renderSteps();
-          $stepInfo.textContent = data.error || "Erreur " + resp.status;
+          $stepInfo.textContent = data.error;
           return;
         }
         dbgSteps = data.steps || [];

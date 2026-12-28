@@ -8,7 +8,6 @@
 //! programme, un template ne peut donc lire ni fichier, ni base, ni réseau.
 
 mod app;
-mod examples;
 
 use std::io::{Read, Write};
 use std::net::TcpStream;

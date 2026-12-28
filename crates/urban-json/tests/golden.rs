@@ -71,6 +71,22 @@ fn behaves_like_the_original() {
     assert!(mismatches.is_empty(), "{} écart(s) :\n{}", mismatches.len(), mismatches.join("\n"));
 }
 
+/// `today` dépend du jour : elle ne peut pas être enregistrée avec les autres cas.
+#[test]
+fn today_is_the_current_day_at_midnight() {
+    let template = Template::parse(r#"{ "now": now(), "today": today(), "utc": [now(true), today(true)] }"#).unwrap();
+    // Minuit peut passer entre deux appels : le second essai tranche.
+    let holds = || {
+        let result = template.transform(&Value::Null).unwrap();
+        let read = |value: &Value| value.as_str().unwrap().to_string();
+        let utc = result.get("utc").unwrap().as_array().unwrap();
+        let day = |now: String| format!("{}T00:00:00", &now[..10]);
+        read(result.get("today").unwrap()) == day(read(result.get("now").unwrap()))
+            && read(&utc[1]) == day(read(&utc[0])) + "+00:00"
+    };
+    assert!(holds() || holds());
+}
+
 #[test]
 fn describes_the_same_functions() {
     let expected = Value::parse(include_str!("golden/catalog.json")).unwrap();

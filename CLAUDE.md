@@ -23,3 +23,8 @@ enregistre la trace. La grammaire de référence est dans `grammar/`.
 - Une erreur de données est `Error::new`, que `trydefault` rattrape. Aucune entrée
   ne doit faire paniquer le moteur : `unwrap` et `expect` sont refusés hors tests.
 - Les plugins ne sont jamais accessibles par défaut, ni liés au playground.
+
+## Livraisons
+
+- Une livraison sur `dev` publie la page statique (`pages.yml`).
+- Une livraison sur `main` crée une release GitHub (`release.yml`).
