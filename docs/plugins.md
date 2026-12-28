@@ -10,8 +10,8 @@
 
 ```toml
 [dependencies]
-urban-json = { git = "https://github.com/tasty-dandy/Jslt" }
-urban-json-plugins = { git = "https://github.com/tasty-dandy/Jslt", default-features = false, features = ["csv", "xml"] }
+urban-json = "0.9"
+urban-json-plugins = { version = "0.9", default-features = false, features = ["csv", "xml"] }
 ```
 
 ```rust
